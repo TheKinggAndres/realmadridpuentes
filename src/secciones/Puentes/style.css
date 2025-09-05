@@ -1,0 +1,74 @@
+/* Contenedor general */
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Footer */
+.footer {
+  background: #fff;
+  border-top: 1px solid #e1e5ea;
+  padding: 20px 40px;
+  font-family: RMNeue, Arial, Helvetica, sans-serif;
+  color: #14142b;
+}
+
+/* Parte superior: Logo + Redes */
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.logo {
+  height: 56px;
+}
+
+.socials {
+  display: flex;
+  gap: 20px;
+  font-size: 22px;
+}
+
+.socials a {
+  color: #14142b;
+  transition: color 0.3s ease;
+}
+
+.socials a:hover {
+  color: #3e31fa; /* Azul del RM */
+}
+
+/* Línea separadora */
+.footer hr {
+  border: none;
+  border-top: 1px solid #e1e5ea;
+  margin: 15px 0;
+}
+
+/* Parte inferior */
+.footer-bottom {
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.footer-links a {
+  color: #14142b;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #3e31fa;
+}
